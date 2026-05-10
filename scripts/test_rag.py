@@ -16,7 +16,7 @@ class YoctoRAG:
         
         # 2. NEW GEMINI LLM SETUP (Using the new google-genai SDK)
         # PASTE YOUR API KEY BELOW
-        self.gemini_client = genai.Client(api_key="AIzaSyBlHpKLjNiI0rZFO9OYlh_f84BveOHmLD8")
+        self.gemini_client = genai.Client(api_key="YOUR API KEY")
         self.llm_model = "gemini-2.5-flash"
 
         # 3. Initialize SQLite Chat History
