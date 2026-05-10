@@ -1,0 +1,8 @@
+[
+  {
+    "error_type": "dev-so",
+    "error_message": "QA Issue: non -dev/-dbg/nativesdk- package contains symlink",
+    "explanation": "This QA error happens when a shared library symlink (for example: libfoo.so -> libfoo.so.1) is packaged into the main runtime package instead of the -dev package. The symlink is only required during compile/link time.",
+    "solution": "Update your recipe so FILES:${PN} only includes versioned shared libraries (*.so.*) and not unversioned symlinks (*.so).\n\nExample:\n\nFILES:${PN} += \"${libdir}/*.so.*\"\nFILES:${PN}-dev += \"${libdir}/*.so\"\n\nWrong:\nFILES:${PN} += \"${libdir}/*.so\"\n\nCorrect:\nFILES:${PN} += \"${libdir}/*.so.*\""
+  }
+]

@@ -1,0 +1,20 @@
+
+# Core AI/ML
+sentence-transformers==2.2.2
+torch 
+chromadb 
+
+# Web Scraping & Data Processing
+beautifulsoup4 
+requests 
+python-magic 
+chardet 
+
+# Testing & Utilities
+pytest 
+python-dotenv 
+typer
+rich 
+EOF
+
+
